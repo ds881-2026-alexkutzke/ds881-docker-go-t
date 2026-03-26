@@ -1,0 +1,5 @@
+*.md
+*.sh
+*.Dockerfile
+.git
+.gitignore  
