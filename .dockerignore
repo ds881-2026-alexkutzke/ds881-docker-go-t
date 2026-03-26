@@ -1,0 +1,15 @@
+
+.git
+.gitignore
+
+calculadora
+*.exe
+*.bin
+
+*.log
+tmp/
+.vscode/
+.idea/
+
+README.md
+docs/
